@@ -4,5 +4,5 @@ The objective of this documentation is to show how is Universal Application Asse
 
 Following there is a table of contents of all the themes touched:
 
-- [Compiling files](Compiling-files.md)
-- [Specifying an ISA](YAML-isa-file.md)
+- [Compiling files](Compiling-files)
+- [Specifying an ISA](YAML-isa-file)
